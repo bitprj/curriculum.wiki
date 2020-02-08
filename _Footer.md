@@ -1,1 +1,1 @@
-<img src="https://i.ibb.co/g7HFCcZ/sticker-no-Text.png" alt="drawing" width="20px"/> <br>Bit Project 2020
+<img src="https://i.ibb.co/g7HFCcZ/sticker-no-Text.png" alt="drawing" width="20px"/> <br>Made with 🐮 from Davis, CA
