@@ -37,7 +37,8 @@ Prior to this stage, reviewers will be assigned a week of a bootcamp. Initially,
 
 Every Tuesday, reviewers should set up milestones for their developers to hit for the week. Each milestone should be labelled: 
 
-> Week of (Date of Tuesday) - (Developer)
+> Week of *Date of Tuesday*  - *Developer*
+> Example: Week of 1/28 - Jason
 
 
 
