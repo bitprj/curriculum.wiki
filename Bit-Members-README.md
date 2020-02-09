@@ -50,6 +50,9 @@ The body of the issue should be separated by card. Markdown headings should be u
 * Card should be split to be more bite-size
 ---
 
+Each issue should have 2-6 bullet points. There isn't a one-size-fits-all approach to creating issues, as issues cover a wide breadth of topics. In terms of raising issues, our curriculum is based off of a "Bible" that can be found here. 
+
+That being said here are some approaches I recommend taking if you are struggling to find an approach that works for you: 
 - Look at activity/lab from perspective of a couple labels: only make feedback for those labels
 - Make feedback encompassing all labels and then split into issues depending on length
 - If there is so much feedback for one label type, you can just make feedback for one label! That is fine
