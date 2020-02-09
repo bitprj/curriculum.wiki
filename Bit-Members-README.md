@@ -112,7 +112,7 @@ At every open hours meeting every Tuesday, reviewers should have the following a
 * Answer any questions or concerns developers may have
 
 #### Milestones
-Every Tuesday, reviewers should set up milestones for their developers to hit for the week. Each milestone should be labelled: 
+Every Tuesday, reviewers should set up _individual milestones_ for their developers to hit for the week. Each milestone should be labelled: 
 
 > Week of *Date of Tuesday* (WK *Week number of quarter*) - *Developer*
 
@@ -124,15 +124,46 @@ Each milestone needs to also be marked with a _due date_ of the next open hours 
 
 During open hours, every reviewer should be assigning issues that add up to a weight of 10 for each developer. If there are not enough issues, reviewers should instruct the developers to create issues at open hours. By the end of open hours, everyone should know their milestone and where to find their tasks for the week. 
 
+To recap, each _individual_ milestone should have: 
+1. Proper title
+2. Due Date of Next Tues
+3. Issues that add up to weight of 10
+
+There are also milestones per team, reviewers should place all the pull requests associated with their team. 
+
 ### Stage 1: Before 1st Review
 
+After reviewers have made the milestones for the week, developers can locate their milestone for the week to find issues they are assigned. *Every milestone is due by the next open hours.* 
+
+Each developer **will work in their own branch** labelled by their first name. If you are a new developer, please make a branch labelled as your first name. 
+
+Then each developer should work on their cards that pertain to their issues, in Markdown format. You can find an introduction to Markdown here: 
+[TO DO: Markdown/Typora Guide]
+
+#### Developers: Pull Requests
+
+When finished, developers should push their work as commits to their own branch, and start a pull request from the **developer's branch to their reviewer's branch**. Each pull request title has the following format: 
+
+> Activity/Lab (task_number) (activity/lab name): (title)
+
+> Example: Activity 2.2.1 Bookkeeper: Styling, Visuals, Rearranging Cards
+
+For non-core modules, simply replace (task_number) with (module_name).(activity_number). If an activity number is not given then please let Kevin know. 
+
+> Example: Activity Postman.1 Testing API Endpoints: Content
+
+In the **body of a pull request**, it should close all assigned issues followed by a bullet point summary of what changes have been made. Here is an example:   
+
+> Closes Issues #53 #54
+> * Fixes content and visuals in n-Colorable Lab
+> * Fixes content and context associated with 1.md, 11.md, 111.md
+
+
+
+
+
+
 - Developers
-  - Assigned issues to work in, usually in a specific lab/activity
-    - Each activity/lab is in an assigned folder
-    - Issue notifications can be found in top right corner
-  - Create a branch named firstname_activityorlabname
-    - ex. Kevin_AnalyzingTweetsActivity
-  - Find issues to work on for your assigned activity/lab
   - Develop curriculum by DevRel Stage 1 Requirements
   - Devs upload folder of .md files to the folder assigned
   - Start **pull request** and assign to reviewer
