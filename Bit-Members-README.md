@@ -1,6 +1,15 @@
 # Developer Relations Workflow with GitHub
 
+Developers should go through stages 1-3 and reviewers should go through stages 0-3.
+
+This workflow streamlines the development of curriculum for a set of engaging, fun and informative workshops which in turn will form the basis of 3-week bootcamps in a specific topic. Here are the bootcamps we are currently working on:
+* Leetcode (Data Structures and Algorithms)
+* Intro to Twitter API 
+* Back-End Web Development (Node.js + Express.js + MongoDB: "MEN")
+
 ## Stage Overview
+
+Stage 0 (Pre-Development): Generating Issues
 
 Stage 1 (Pre-Review): DevRel Stage 1
 
@@ -9,8 +18,6 @@ Stage 2 (Post-Review): Continue Perfecting DevRel Stage 1 + DevRel Stage 2
 Stage 3 (Kevin): Kevin conducts final review
 
 Stage 4 (Writers): Writers re-style curriculum for grammar, writing style etc.
-
-Stage 5 (Contentful): Writers copy and paste into Contentful
 
 Additionally, Stages 1-3 are handled and marked within GitLab.
 
@@ -22,7 +29,18 @@ Stage 5 is Contentful.
 
 Bullet points indicate steps to be completed, when all the bullet points are done in order, then the corresponding status for that stage should be marked in Airtable.
 
-### Stage 0: Issues and Milestones
+Prior to this stage, reviewers will be assigned a week of a bootcamp. Initially, depending on the task at hand, reviewers may have to work out a general activity plan for the week they are assigned, or they are already provided. Please consult Kevin if you are unsure about the general flow and overview of the activities you are responsible for.
+
+## For Reviewers
+
+### Stage 0: Setting up Issues and Milestones
+
+Every Tuesday, reviewers should set up milestones for their developers to hit for the week. Each milestone should be labelled: 
+
+> Week of (Date of Tuesday) - (Developer)
+
+
+
 
 - Issues
   - Come up with issues
