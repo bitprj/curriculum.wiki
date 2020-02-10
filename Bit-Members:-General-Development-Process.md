@@ -135,7 +135,9 @@ There are also milestones per team, reviewers should place all the pull requests
 
 After reviewers have made the milestones for the week, developers can locate their milestone for the week to find issues they are assigned. *Every milestone is due by the next open hours.* 
 
-Each developer **will work in their own branch** labelled by their first name. If you are a new developer, please make a branch labelled as your first name. 
+Each developer **will work in their own branch** labelled by their first name. 
+
+If you are a new developer, please make a branch labelled as your first name. If you are unsure on how to use GitHub in general, please follow [this guide](https://github.com/bitprj/curriculum/wiki/Bit-Developers:-Contributing-on-GitHub) to working on GitHub with our curriculum before proceeding.
 
 Then each developer should work on their cards that pertain to their issues, in Markdown format. You can find an introduction to Markdown here: 
 [TO DO: Markdown/Typora Guide]
