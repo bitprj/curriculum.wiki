@@ -2,13 +2,15 @@ The reviewer will assign issues to certain developers (aka you), asking you to f
 
 ## Step 1: Creating a Branch with your name
 
-Go to the Bit Project Github repository that was shared with you. Under the code tab, click on the button of Branch: master. A drop down should appear and allow you to type in the search bar. Type in your name, as the name of the branch. Select create branch: _your name_. Once you create your branch, you will make all of your changes to the files within this branch. 
+Go to the Bit Project Github repository that was shared with you. 
+Under the code tab, click on the button of Branch: master. A drop down should appear and allow you to type in the search bar. 
+Type in your name, as the name of the branch. Select create branch: _your name_. Once you create your branch, you will make all of your changes to the files within this branch. 
 
 ![GitHub branch](https://projectbit.s3-us-west-1.amazonaws.com/docs/Making+a+Branch.png)
 
 ## Step 2: Github Desktop
 
-We recommend that you use Github Desktop. Refer to the Github Desktop Set-Up guide [here](https://github.com/bitprj/curriculum/wiki/Bit-Members:-Guide-to-GitHub-Desktop) for how to download Github. Once your Github Desktop is set up with the Bit Project repository, click Fetch (or Pull) Origin at the top of the window. This “fetches” the latest version of the repository. Select your own branch that you previously created. Then open the repository in your external editor of your preference.
+We recommend that you use Github Desktop. Refer to the Github Desktop Set-Up guide [here](https://github.com/bitprj/curriculum/wiki/Bit-Members:-Guide-to-GitHub-Desktop) for how to download and use Github Desktop for your work. Once your Github Desktop is set up with the Bit Project repository, click Fetch (or Pull) Origin at the top of the window. This “fetches” the latest version of the repository. Select your own branch that you previously created. Then open the repository in your external editor of your preference.
 
 ![Desktop Change Branch](https://projectbit.s3-us-west-1.amazonaws.com/docs/Desktop+Change+Branch.png)
 
@@ -40,22 +42,37 @@ Now back to the Github website. Within the code tab, there should be a notificat
 
 ![Start Pull Req](https://projectbit.s3-us-west-1.amazonaws.com/docs/GitHub+Start+Pull+Req.png)
 
-Your base should be the master branch while the compare should be your branch. Make sure the name of the request accurately reflects what you are doing. 
+Your base should be the master branch while the compare should be your branch. 
 
-Follow the following format when naming the pull request:
+Now that you know how to use GitHub Desktop, you should head back to the general development process and continue where you left off. If you are accessing this document by itself with no previous link here, here is some information copied and pasted on how you should actually create your pull request:
 
-In the comment section, you must mention which issue(s) you resolved (i.e. Close issue #...) . On the right of the pull request, change the label to Stage 1: Pre-review as this is the stage you have just completed. Change the assignees to your reviewer, assigning them to look over your work. Then press on the big green button of Create pull request.
+
+
+When finished, developers should push their work as commits to their own branch, and start a pull request from the **developer's branch to their reviewer's branch**. Each pull request title has the following format: 
+
+> [Activity/Lab (task_number)] (activity/lab name): (title)
+
+> Example: [Activity 2.2.1] Bookkeeper: Styling, Visuals, Rearranging Cards
+
+For non-core modules, simply replace (task_number) with (module_name).(activity_number). If an activity number is not given then please let Kevin know. 
+
+> Example: [Activity Postman.1] Testing API Endpoints: Content
+
+In the **body of a pull request**, it should close all assigned issues followed by a bullet point summary of what changes have been made, and mention your reviewer. Here is an example:   
+
+> Closes Issues #53 #54
+> * Fixes content and visuals in n-Colorable Lab
+> * Fixes content and context associated with 1.md, 11.md, 111.md
+> @JasonL24
+
+A template for every pull request is provided. Please make sure to assign a stage label and an assignee (reviewer).
+
+For making your feedback easy to understand and helpful for everyone, please click [here](https://github.blog/2015-01-21-how-to-write-the-perfect-pull-request/) for a guide on writing the perfect pull request from GitHub.
+
+Afterwards, the pull request should be started and assigned to reviewer. The label "Stage 1: Pre-Review" needs to be attributed too.
+
+**It is recommended to start one pull request for the entire week's work, to make reviewers' work more manageable.**
+
 
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fb973948-ce8b-43da-8bb4-45862bf147da/Screen_Shot_2020-01-28_at_12.29.48_AM.png](https://projectbit.s3-us-west-1.amazonaws.com/docs/Open+Pull+Req.png)
 
-Photo comment is not correct. Please put Close issue #
-
-## Step 5.5: Reviewer Comments
-
-## Step 6: Resolving Reviewer Comments/Issues
-
-*(Incomplete)* Repeat steps 2-5
-
-## Step 6.5: Assign Reviewer to Kevin
-
-Once the reviewer deems the work as satisfactory, the reviewer will assign the work to Kevin to make the final assessment. The request will be labeled as Stage 2.
