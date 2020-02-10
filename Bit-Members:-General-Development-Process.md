@@ -46,11 +46,11 @@ Each issue should have two labels: a *category label* and a *difficulty label*. 
 
 Here are the difficulty labels for each issue:
 
-    1. Easy (1)
-    2. Medium (2)
-    3. Hard (3)
-    4. Writing (4)
-    5. Visuals (5)  
+    1. Easy (Difficulty of 1)
+    2. Medium (Difficulty of 2)
+    3. Hard (Difficulty of 3)
+    4. Writing (Difficulty of 4)
+    5. Visuals (Difficulty of 5)  
 
 Easy, Medium and Hard difficulty cards should cover DevRel Stage 1. 
 Writing indicates new cards or new content needs to be made. 
