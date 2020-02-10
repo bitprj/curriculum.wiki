@@ -183,7 +183,11 @@ Upon being assigned a pull request from Stage 1, the reviewer should review the 
 
 ![Files Changed Example](https://projectbit.s3-us-west-1.amazonaws.com/docs/Files_Changed_Example.PNG)
 
-After the first review, regardless of if there are comments or not, the reviewer should **change the label on the request to a Stage 2 label**. The reviewer should then let the developers know that comments have been left, and then the developers and reviewer work together to resolve those comments. Developers should commit **to their pull request** when working. With each commit, please be aware that the existing comments will go away. When all the comments have been resolved, the reviewer should merge the pull request.
+After the first review, regardless of if there are comments or not, the reviewer should **change the label on the request to a Stage 2 label**. The reviewer should then provide a summary of their review as well as the review status (Comment/Approve/Request changes). 
+
+![Review Example](https://projectbit.s3-us-west-1.amazonaws.com/docs/Review.PNG)
+
+And then the developers and reviewer work together to resolve those comments. Developers should commit **to their pull request** when working. With each commit, please be aware that the existing comments will go away. When all the comments have been resolved, the reviewer should merge the pull request.
 
 When the reviewer has merged pull requests from all of the team, all of the issues mentioned in devs' pull requests should go away. 
 
