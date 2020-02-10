@@ -19,12 +19,6 @@ Stage 3 (Kevin): Kevin conducts final review
 
 Stage 4 (Writers): Writers re-style curriculum for grammar, writing style etc.
 
-Additionally, Stages 1-3 are handled and marked within GitHub.
-
-Stage 4 is the GitHub issue that Kevin will raise.
-
-Stage 5 is Contentful.
-
 ## Stage Processes
 
 Bullet points indicate steps to be completed, when all the bullet points are done in order, then the corresponding status for that stage should be marked in Airtable.
@@ -63,14 +57,16 @@ Visuals indicate custom-made visuals.
 ### Naming Issues
 
 You should be _naming issues_ with the following format: 
-> Activity/Lab (task_number) (activity/lab name): (title)
+> [Activity/Lab (task_number)] (activity/lab name): (title)
 
-> Example: Activity 2.2.1 Bookkeeper: Styling, Visuals, Rearranging Cards
+> Example: [Activity 2.2.1] Bookkeeper: Styling, Visuals, Rearranging Cards
 > https://github.com/bitprj/curriculum/issues/4
 
 For non-core modules, simply use the module name in place of the task_number.
 
-> Example: Activity Postman.1 Testing API Endpoints: Content
+> Example: [Activity Postman.1] Testing API Endpoints: Content
+
+A template "Activity/Lab Issue Template" is given. 
 
 ### Issue Content
 
@@ -85,6 +81,8 @@ The body of the issue should be separated by card. Markdown headings should be u
 * Indent code appropriately
 * Card should be split to be more bite-size
 ---
+
+Please do follow the template for issues provided.
 
 Each issue should have **2-6 bullet points**. There isn't a one-size-fits-all approach to creating issues, as issues cover a wide breadth of topics. In terms of raising issues, our curriculum is based off of a "Bible" that can be found here. Generally speaking you should read the curriculum with the perspective of a student that only has learned up to the topic covered, nothing else. If there is anything that should be improved based on the "Bible" then that should be included in the feedback.  
 
@@ -144,25 +142,30 @@ Then each developer should work on their cards that pertain to their issues, in 
 
 When finished, developers should push their work as commits to their own branch, and start a pull request from the **developer's branch to their reviewer's branch**. Each pull request title has the following format: 
 
-> Activity/Lab (task_number) (activity/lab name): (title)
+> [Activity/Lab (task_number)] (activity/lab name): (title)
 
-> Example: Activity 2.2.1 Bookkeeper: Styling, Visuals, Rearranging Cards
+> Example: [Activity 2.2.1] Bookkeeper: Styling, Visuals, Rearranging Cards
 
 For non-core modules, simply replace (task_number) with (module_name).(activity_number). If an activity number is not given then please let Kevin know. 
 
-> Example: Activity Postman.1 Testing API Endpoints: Content
+> Example: [Activity Postman.1] Testing API Endpoints: Content
 
-In the **body of a pull request**, it should close all assigned issues followed by a bullet point summary of what changes have been made. Here is an example:   
+In the **body of a pull request**, it should close all assigned issues followed by a bullet point summary of what changes have been made, and mention your reviewer. Here is an example:   
 
 > Closes Issues #53 #54
 > * Fixes content and visuals in n-Colorable Lab
 > * Fixes content and context associated with 1.md, 11.md, 111.md
+> @JasonL24
+
+A template for every pull request is provided. Please make sure to assign a stage label and an assignee (reviewer).
+
+For making your feedback easy to understand and helpful for everyone, please click [here](https://github.blog/2015-01-21-how-to-write-the-perfect-pull-request/) for a guide on writing the perfect pull request from GitHub.
 
 Afterwards, the pull request should be started and assigned to reviewer. The label "Stage 1: Pre-Review" needs to be attributed too.
 
 **It is recommended to start one pull request for the entire week's work, to make reviewers' work more manageable.**
 
-**TLDR:**
+**Stage 1 Summary:**
 * Check milestone for tasks
 * Work in own branch to resolve assigned issues
 * When done, start pull request from your branch to reviewer's branch
@@ -174,48 +177,42 @@ Afterwards, the pull request should be started and assigned to reviewer. The lab
 
 ## Stage 2: After 1st Review
 
-Upon being assigned a pull request from Stage 1, the reviewer should review the pull request and see if the issues and summary in the pull request were fully addressed. If necessary, the reviewers should leave comments on the request by going to the Files Changed tab.
+Upon being assigned a pull request from Stage 1, the reviewer should review the pull request by checking out the branch associated with that pull request on GitHub Desktop, and see if the issues and summary in the pull request were fully addressed. If necessary, the reviewers should leave comments on the request _on GitHub_ by going to the Files Changed tab. ![Files Changed Example](https://projectbit.s3-us-west-1.amazonaws.com/docs/Files_Changed_Example.PNG)
 
+After the first review, regardless of if there are comments or not, the reviewer should **change the label on the request to a Stage 2 label**. The reviewer should then let the developers know that comments have been left, and then the developers and reviewer work together to resolve those comments. Developers should commit **to their pull request** when working. With each commit, please be aware that the existing comments will go away. When all the comments have been resolved, the reviewer should merge the pull request.
 
-After the first review, regardless of if there are comments or not, the reviewer should **give the request a Stage 2 label**. 
+When the reviewer has merged pull requests from all of the team, all of the issues mentioned in devs' pull requests should go away. 
 
-- Reviewer reviews .md files
-  - Leave feedback in terms of **comments** on merge request
-    - Check merge request notification in top right corner
-    - Go to Merge request
-    - Click on Changes tab
-  - Reviewer leaves comments in Changes tab
-    - Types of issues
-      - Context (explanations of underlying concepts)
-      - Content (code and explanations of code)
-      - Styling (separating cards into steps, typos, flow, only local images)
-      - Ordering (ordering of cards, moving parts of card content to another)
-      - Visuals (custom visuals)
-      - Create (need to create a new card)
-    - Resolve all comments into an issue
-      - Button in upper right
-      - Repeat entire process to make multiple issues when necessary
-- Developer responds to comments
-  - By going to issue
-  - Checking out a pull request's branch https://stackoverflow.com/questions/2236743/git-refusing-to-fetch-into-current-branch/19205680
-    - then `git pull` to get latest code and work on comments locally
-- Developer + reviewer work together to get all comment threads resolved
-- Reviewer changes assignee to Kevin
-- Mark "Post-Review" in GitLab "label"
+The reviewer should start a pull request from his or her branch to `master`, with all the activities and labs titled and formatted. The titling of _one_ lab or activity can be found:
+
+> [Activity/Lab (task_number)] (activity/lab name): (title)
+
+> Example: [Activity 2.2.1] Bookkeeper: Styling, Visuals, Rearranging Cards
+
+For non-core modules, simply replace (task_number) with (module_name).(activity_number). If an activity number is not given then please let Kevin know. 
+
+> Example: [Activity Postman.1] Testing API Endpoints: Content
+
+A reviewer's pull request should be similar to a developer's, the only differences being that the issues that are referenced should technically be closed, and that I (kavuong) should be mentioned. The label should be marked Stage 3: Final Review.
+
+**Stage 2 Summary:**
+* Reviewer reviews pull request in each of devs' branch
+* Reviewer leaves comments in GitHub
+* Reviewer and devs work together to resolve comments
+* When done, reviewer closes pull request, starts new one to `master` with Kevin (kavuong) assigned and Stage 3 label
 
 ### Stage 3: Final Review
 
-- Kevin conducts one final review, makes comments where necessary
-- Kevin works with reviewer and developers to resolve comments
-- When all comments resolved, Kevin updates GitLab status to "Final Review", merges the request!
+In this stage, Kevin will conduct one final review, and similar to the reviewers, make changes where necessary and then work with the reviewer and devs to resolve comments.
+
+When all comments are resolved, Kevin will merge the request!
 
 ### Stage 4: Technical Writers
 
-- Kevin raises an issue and changes assignee to writer
-  - Writer will re-style curriculum
-- When finished, writers mark status to "Final Edits"
+Once Stage 3 has completed, that indicates the development work is done, but still needs to be edited by one of our technical writers.
 
-### Stage 5: Contentful
+Kevin will raise an issue with the label Stage 4. To differentiate, Kevin will put a label of and assign to a technical writer. When finished, the writer should start a pull request directly to master labelled with Stage 4, following the aforementioned issue template.
 
-- Writers copy and paste into Contentful, format accordingly
-- Writers finish, publish within Contentful
+### Stage 5: Netlify CMS
+
+To be announced.
