@@ -100,7 +100,7 @@ To summarize, every issue needs to have the following:
 3. Difficulty Label
 4. 2-6 bullet points of content, titled by card 
 
-### Stage 0: Setting up Issues and Milestones (Open Hours)
+## Stage 0: Setting up Issues and Milestones (Open Hours)
 
 
 At every open hours meeting every Tuesday, reviewers should have the following agenda and responsibilities: 
@@ -111,7 +111,7 @@ At every open hours meeting every Tuesday, reviewers should have the following a
 * Assign activities and labs to new milestones, make sure devs are clear on that  
 * Answer any questions or concerns developers may have
 
-#### Milestones
+### Milestones
 Every Tuesday, reviewers should set up _individual milestones_ for their developers to hit for the week. Each milestone should be labelled: 
 
 > Week of *Date of Tuesday* (WK *Week number of quarter*) - *Developer*
@@ -131,7 +131,7 @@ To recap, each _individual_ milestone should have:
 
 There are also milestones per team, reviewers should place all the pull requests associated with their team. 
 
-### Stage 1: Before 1st Review
+## Stage 1: Before 1st Review
 
 After reviewers have made the milestones for the week, developers can locate their milestone for the week to find issues they are assigned. *Every milestone is due by the next open hours.* 
 
@@ -140,7 +140,7 @@ Each developer **will work in their own branch** labelled by their first name. I
 Then each developer should work on their cards that pertain to their issues, in Markdown format. You can find an introduction to Markdown here: 
 [TO DO: Markdown/Typora Guide]
 
-#### Developers: Pull Requests
+### Developers: Pull Requests
 
 When finished, developers should push their work as commits to their own branch, and start a pull request from the **developer's branch to their reviewer's branch**. Each pull request title has the following format: 
 
@@ -158,28 +158,26 @@ In the **body of a pull request**, it should close all assigned issues followed 
 > * Fixes content and visuals in n-Colorable Lab
 > * Fixes content and context associated with 1.md, 11.md, 111.md
 
+Afterwards, the pull request should be started and assigned to reviewer. The label "Stage 1: Pre-Review" needs to be attributed too.
+
+**It is recommended to start one pull request for the entire week's work, to make reviewers' work more manageable.**
+
+**TLDR:**
+* Check milestone for tasks
+* Work in own branch to resolve assigned issues
+* When done, start pull request from your branch to reviewer's branch
+  * Properly titled
+  * In body of pull request: closes issues and summary 
+  * Assigned to reviewer
+  * With "Stage 1" label
+* **One pull request per week**
+
+## Stage 2: After 1st Review
+
+Upon being assigned a pull request from Stage 1, the reviewer should review the pull request and see if the issues and summary in the pull request were fully addressed. If necessary, the reviewers should leave comments on the request by going to the Files Changed tab.
 
 
-
-
-
-- Developers
-  - Develop curriculum by DevRel Stage 1 Requirements
-  - Devs upload folder of .md files to the folder assigned
-  - Start **pull request** and assign to reviewer
-  - **Reference the Issue you are working on in your MERGE REQUEST!**
-    - Use "Closes #xx" with xx as your issue number in your merge request message
-      - Ex. "Closes #10
-  - Mark "Pre-Review" stage in GitLab "label"
-
-> Note that Stages 2-4 are completed **in the same merge request!**
-
-### Aside on Comments (Stages 2-4)
-
-- Developers: For every single commit to a merge request, please put "/spend xx hours".
-  - We would like to get a good idea of your work to place you in the right team
-
-### Stage 2: After 1st Review
+After the first review, regardless of if there are comments or not, the reviewer should **give the request a Stage 2 label**. 
 
 - Reviewer reviews .md files
   - Leave feedback in terms of **comments** on merge request
