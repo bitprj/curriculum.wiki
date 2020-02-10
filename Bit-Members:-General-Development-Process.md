@@ -36,6 +36,7 @@ Prior to every week's open hours, reviewers should have enough issues for the ne
 
 ### Labeling Issues
 Each issue should have two labels: a *category label* and a *difficulty label*. Here are the general category labels:
+
     - Context (explanations of underlying concepts)
     - Content (code and explanations of code)
     - Styling (separating cards into steps, typos, flow, only local images)
@@ -44,6 +45,7 @@ Each issue should have two labels: a *category label* and a *difficulty label*. 
     - Ordering (card ordering, moving content from card to card)
 
 Here are the difficulty labels for each issue:
+
     1. Easy (1)
     2. Medium (2)
     3. Hard (3)
@@ -177,7 +179,9 @@ Afterwards, the pull request should be started and assigned to reviewer. The lab
 
 ## Stage 2: After 1st Review
 
-Upon being assigned a pull request from Stage 1, the reviewer should review the pull request by checking out the branch associated with that pull request on GitHub Desktop, and see if the issues and summary in the pull request were fully addressed. If necessary, the reviewers should leave comments on the request _on GitHub_ by going to the Files Changed tab. ![Files Changed Example](https://projectbit.s3-us-west-1.amazonaws.com/docs/Files_Changed_Example.PNG)
+Upon being assigned a pull request from Stage 1, the reviewer should review the pull request by checking out the branch associated with that pull request on GitHub Desktop, and see if the issues and summary in the pull request were fully addressed. If necessary, the reviewers should leave comments on the request _on GitHub_ by going to the Files Changed tab.
+
+![Files Changed Example](https://projectbit.s3-us-west-1.amazonaws.com/docs/Files_Changed_Example.PNG)
 
 After the first review, regardless of if there are comments or not, the reviewer should **change the label on the request to a Stage 2 label**. The reviewer should then let the developers know that comments have been left, and then the developers and reviewer work together to resolve those comments. Developers should commit **to their pull request** when working. With each commit, please be aware that the existing comments will go away. When all the comments have been resolved, the reviewer should merge the pull request.
 
