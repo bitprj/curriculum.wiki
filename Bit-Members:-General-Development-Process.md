@@ -2,7 +2,7 @@
 
 Developers should go through Stages 1-3 and reviewers should go through Stages 0-3.
 
-This workflow streamlines the development of curriculum for a set of engaging, fun, and informative workshops which will form the basis of 3-week boot camps about a specific topic. Here are the boot camps we are currently working on:
+This workflow streamlines the development of curriculum for a set of engaging, fun, and informative workshops which will form the basis of 3-week boot camps, each about a specific topic. Here are the boot camps we are currently working on:
 * Leetcode (Data Structures and Algorithms)
 * Intro to Twitter API 
 * Back-End Web Development (Node.js + Express.js + MongoDB: "MEN")
