@@ -52,7 +52,7 @@ Here are the difficulty labels for each issue:
     4. Writing (Difficulty of 4)
     5. Visuals (Difficulty of 5)  
 
-Easy, Medium and Hard difficulty cards should cover DevRel Stage 1. 
+Easy, Medium, and Hard difficulty cards should cover DevRel Stage 1. 
 Writing indicates any new cards or new content that need to be made. 
 Visuals indicate custom-made visuals. 
 
