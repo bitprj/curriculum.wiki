@@ -104,7 +104,7 @@ To summarize, every issue needs to have the following:
 
 
 During every Tuesday's open hours meeting, reviewers have the following responsibilities: 
-* Remind developers who have not met their quota to meet their quota during the meeting
+* Remind developers who have not met their quota to meet it during the meeting
 * Assign and introduce tasks for this week (issues with weight of 10)
   * If there are not enough issues, then developers need to make new issues  
 * Introduce activities and labs that need to be merged for the upcoming week
