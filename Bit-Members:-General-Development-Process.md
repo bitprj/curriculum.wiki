@@ -150,6 +150,10 @@ When finished, developers should push their work as commits to their own branch 
 
 > Example: [Activity 2.2.1] Bookkeeper: Styling, Visuals, Rearranging Cards
 
+If you have multiple activities or labs simply list them inside of brackets, with activity/lab name + title split by semicolon:
+
+> Example: [Activity 2.2.1, Lab 3.3] Bookkeeper Styling, Visuals, Rearranging Cards; Minesweeper Test Cases
+
 For non-core modules, simply replace (task_number) with (module_name).(activity_number). If an activity number is not given, please let Kevin know. 
 
 > Example: [Activity Postman.1] Testing API Endpoints: Content
