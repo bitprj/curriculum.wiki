@@ -1,0 +1,6 @@
+  * [Home](https://github.com/bitprj/curriculum/wiki)
+  * [For Reviewers](https://github.com/bitprj/curriculum/wiki/Bit-Developers:-Contributing-on-GitHub)
+  * [For Developers](https://github.com/bitprj/curriculum/wiki/Bit-Developers:-Contributing-on-GitHub)
+    * [Setting up Github Desktop](https://github.com/bitprj/curriculum/wiki/Bit-Members:-Guide-to-GitHub-Desktop)
+    * [Getting Started with Git](https://github.com/bitprj/curriculum/wiki/Getting-Started-with-Git)
+  * [For Company Partners](https://github.com/bitprj/curriculum/wiki/Company-Partners-Guide)
